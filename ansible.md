@@ -6,16 +6,12 @@ These playbooks are mostly used to test roles, or prove an integration works.
 
 |playbook|
 |--------|
-|[ansible-playbook-cloudtop](https://github.com/robertdebock/ansible-playbook-cloudtop)|
 |[ansible-playbook-consul](https://github.com/robertdebock/ansible-playbook-consul)|
 |[ansible-playbook-haproxy](https://github.com/robertdebock/ansible-playbook-haproxy)|
 |[ansible-playbook-minikube](https://github.com/robertdebock/ansible-playbook-minikube)|
-|[ansible-playbook-mylucie](https://github.com/robertdebock/ansible-playbook-mylucie)|
 |[ansible-playbook-rancher](https://github.com/robertdebock/ansible-playbook-rancher)|
 |[ansible-playbook-terraform](https://github.com/robertdebock/ansible-playbook-terraform)|
-|[ansible-playbook-vault](https://github.com/robertdebock/ansible-playbook-vault)|
 |[ansible-playbook-zabbix](https://github.com/robertdebock/ansible-playbook-zabbix)|
-|[ansible-playbook-elk](https://github.com/robertdebock/ansible-playbook-elk)|
 
 ## [Collections](#collections)
 
