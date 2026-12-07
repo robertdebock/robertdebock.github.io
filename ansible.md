@@ -9,6 +9,7 @@ These playbooks are mostly used to test roles, or prove an integration works.
 |[ansible-playbook-consul](https://github.com/robertdebock/ansible-playbook-consul)|
 |[ansible-playbook-haproxy](https://github.com/robertdebock/ansible-playbook-haproxy)|
 |[ansible-playbook-minikube](https://github.com/robertdebock/ansible-playbook-minikube)|
+|[ansible-playbook-openbao](https://github.com/robertdebock/ansible-playbook-openbao)|
 |[ansible-playbook-rancher](https://github.com/robertdebock/ansible-playbook-rancher)|
 |[ansible-playbook-terraform](https://github.com/robertdebock/ansible-playbook-terraform)|
 |[ansible-playbook-zabbix](https://github.com/robertdebock/ansible-playbook-zabbix)|
